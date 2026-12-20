@@ -1,7 +1,7 @@
 ---
 name: sopia-extension-create
 description: Creates a new SOPIA/ZIZI extension through a deep interview, confirmed specification, scaffolding, build, verification, and security review. Use when the user asks to create or build a new SOPIA or ZIZI extension. 새 SOPIA/ZIZI 확장앱을 만들거나 스캐폴딩해 달라는 요청에 사용한다.
-license: MIT
+license: LicenseRef-MITNC-1.0
 compatibility: Designed for Claude Code and OpenAI Codex CLI/IDE. Requires Node.js, a writable workspace, and shell access. React templates require pnpm or npm.
 metadata:
   author: sopia-bot

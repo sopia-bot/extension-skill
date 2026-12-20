@@ -45,7 +45,7 @@ Claude Code와 OpenAI Codex에서 새 SOPIA/ZIZI 확장앱을 만드는 공개 A
 
 스킬은 포함된 참조에 없는 API를 추측하거나 내부 구현을 탐색하지 않습니다.
 
-> MIT 라이선스는 이 저장소의 스킬, 문서, 템플릿에만 적용됩니다. SOPIA/ZIZI 애플리케이션, 서비스, 상표, 비공개 구현 또는 별도 배포물에 대한 권리를 부여하지 않습니다.
+> MITNC-1.0 라이선스는 이 저장소의 스킬, 문서, 템플릿에만 적용됩니다. SOPIA/ZIZI 애플리케이션, 서비스, 상표, 비공개 구현 또는 별도 배포물에 대한 권리를 부여하지 않습니다.
 
 ## Install for Claude Code
 
@@ -154,4 +154,4 @@ plugins/sopia-extension-toolkit/
 
 ## License
 
-MIT. `LICENSE`를 확인하세요.
+MITNC-1.0. `LICENSE`를 확인하세요.

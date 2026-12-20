@@ -61,7 +61,7 @@ if (!frontmatter) {
 } else {
   if (!/^name: sopia-extension-create$/m.test(frontmatter[1])) fail('SKILL.md: invalid name')
   if (!/^description: .+/m.test(frontmatter[1])) fail('SKILL.md: description missing')
-  if (!/^license: MIT$/m.test(frontmatter[1])) fail('SKILL.md: MIT license metadata missing')
+  if (!/^license: LicenseRef-MITNC-1.0$/m.test(frontmatter[1])) fail('SKILL.md: MITNC-1.0 license metadata missing')
   if (/^allowed-tools:/m.test(frontmatter[1])) fail('SKILL.md: host-specific allowed-tools is not portable')
 }
 
